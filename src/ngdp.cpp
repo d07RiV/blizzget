@@ -36,6 +36,7 @@ namespace NGDP {
     { "test", "Test (Deprecated)" },
     { "storm", "Heroes of the Storm (Deprecated)" },
     { "war3", "Warcraft III Old Ver (Partial)" },
+	{ "w2r", "Warcraft II Remastered" },
     { "w3", "Warcraft III" },
     { "wow", "World of Warcraft Retail" },
     { "wowt", "World of Warcraft Test" },
